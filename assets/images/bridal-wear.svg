@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff7ef"/>
+    <stop offset="0.5" stop-color="#fdecef"/>
+    <stop offset="1" stop-color="#f6d7dd"/>
+  </linearGradient>
+  <linearGradient id="wine" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8b1e3f"/>
+    <stop offset="1" stop-color="#c4496d"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f7d98a"/>
+    <stop offset="1" stop-color="#c6922e"/>
+  </linearGradient>
+  <linearGradient id="rose" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffd6df"/>
+    <stop offset="1" stop-color="#d98aa2"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#180f16" flood-opacity="0.22"/>
+  </filter>
+  <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#180f16" flood-opacity="0.14"/>
+  </filter>
+</defs>
+
+<rect width="900" height="700" rx="38" fill="url(#bg)"/>
+<circle cx="730" cy="120" r="120" fill="#fff" opacity=".5"/>
+<g filter="url(#shadow)">
+<path d="M455 90 C510 150 550 280 610 600 C530 655 380 655 300 600 C360 280 400 150 455 90Z" fill="url(#wine)"/>
+<circle cx="455" cy="88" r="34" fill="#ffd9c8"/>
+<path d="M405 165 C430 192 480 192 505 165" fill="none" stroke="#fff" stroke-width="18" opacity=".36"/>
+<path d="M335 430 C420 468 510 468 580 430" fill="none" stroke="#fff" stroke-width="18" opacity=".24"/>
+<path d="M320 555 C405 600 510 600 590 555" fill="none" stroke="#d4a84f" stroke-width="16" opacity=".78"/>
+</g>
+</svg>
